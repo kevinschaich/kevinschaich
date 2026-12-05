@@ -19,7 +19,10 @@ const siteMono = Fragment_Mono({
 
 const TITLE = "Kevin Schaich | Darkgrade";
 const DESCRIPTION = "Building Darkgrade: local-first AI for creative pros.";
-const OG_IMAGE = "https://kevinschaich.com/opengraph.png";
+// darkgrade.com's moving link card, copied from its `bun run motion-card`: iMessage plays the video, and the
+// still is its first frame, so nothing jumps between them.
+const OG_IMAGE = "https://kevinschaich.com/darkgrade_opengraph_motion.png";
+const OG_VIDEO = "https://kevinschaich.com/darkgrade_opengraph_motion.mp4";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kevinschaich.com"),
@@ -33,7 +36,8 @@ export const metadata: Metadata = {
     title: TITLE,
     siteName: TITLE,
     description: DESCRIPTION,
-    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Kevin Schaich" }],
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Darkgrade: run Sony, Canon and Nikon cameras from your computer" }],
+    videos: [{ url: OG_VIDEO, secureUrl: OG_VIDEO, type: "video/mp4", width: 1200, height: 630 }],
     type: "website",
     url: "https://kevinschaich.com",
   },
