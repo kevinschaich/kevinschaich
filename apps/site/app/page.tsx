@@ -1,5 +1,21 @@
+import type { Metadata } from "next";
 import { Dust } from "@/app/components/dust/dust";
+import { metadata as siteMetadata } from "@/app/layout";
 import { Lockup, WordmarkSprite } from "@/app/components/wordmark";
+
+// The home page's own card with Darkgrade's camera turning on it, drawn by darkgrade.com's `bun run motion-card`
+// (`--card` /opengraph.png): iMessage plays the video, and the still is its first frame, so nothing jumps.
+const OG_STILL = "https://kevinschaich.com/opengraph_motion.png";
+const OG_VIDEO = "https://kevinschaich.com/opengraph_motion.mp4";
+
+export const metadata: Metadata = {
+  openGraph: {
+    ...siteMetadata.openGraph,
+    images: [{ url: OG_STILL, width: 1200, height: 630, alt: "Kevin Schaich" }],
+    videos: [{ url: OG_VIDEO, secureUrl: OG_VIDEO, type: "video/mp4", width: 1200, height: 630 }],
+  },
+  twitter: { ...siteMetadata.twitter, images: [OG_STILL] },
+};
 
 /** This page's sheet number, in its own series. */
 const DOCUMENT_NUMBER = "KS-LP-001";
