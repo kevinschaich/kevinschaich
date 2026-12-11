@@ -44,6 +44,7 @@ const DARKGRADE_LINKS = [
 ];
 
 const PERSONAL_LINKS = [
+  { label: "Free files from my posts", detail: "Kits", href: "/kits" },
   { label: "Everything I've built", detail: "Projects", href: "/projects" },
   {
     label: "Kevin on LinkedIn",
