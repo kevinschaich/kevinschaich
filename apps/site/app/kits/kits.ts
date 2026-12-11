@@ -15,6 +15,30 @@ export type Kit = {
 
 export const KITS: Kit[] = [
   {
+    slug: "keep-list",
+    tag: "Local AI · 7 files, 41.9 GB",
+    title: "The open models worth the disk space",
+    desc: "I ran 39 local models through one tool-use test and 26 speech models through one voice test on the same machine. A 3.5 GB file got 30 of 33 turns right. A 16.8 GB file got all 33. These are the seven I would keep, all Apache-2.0 or MIT, with a script that fetches them and checks each against the exact file I tested.",
+    file: {
+      url: "/kit-files/keep-list.zip",
+      name: "keep-list.zip",
+      meta: "Zip · the list, fetch.sh, and a sheet of all 65 models with checksums",
+    },
+    extras: [
+      { url: "/kit-files/keep-list.md", name: "keep-list.md", label: "Just the list" },
+      { url: "/kit-files/fetch.sh", name: "fetch.sh", label: "Just the script" },
+      { url: "/kit-files/keep-list.csv", name: "keep-list.csv", label: "All 65 models" },
+    ],
+    steps: [
+      "Unzip",
+      "sh fetch.sh small (5.6 GB), mid (23.4 GB) or all (41.9 GB)",
+      "It resumes broken downloads and stops if a file is not the one tested",
+      "Run it again any time to re-verify what you have",
+    ],
+    listPrefix: "",
+    list: ["README.md (the seven, measured)", "fetch.sh (curl + shasum only)", "keep-list.csv (all 65 models)"],
+  },
+  {
     slug: "film",
     tag: "Claude Code · 1 skill + kit",
     title: "The skill that made a 13-minute documentary",
