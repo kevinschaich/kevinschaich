@@ -12,14 +12,14 @@ Seven open model files worth the disk space, picked from 39 local models I ran t
 | big | tools | Qwen3.6 35B-A3B (UD-Q3_K_XL) | Qwen | 16.8 GB | 20.9 GB | 33 of 33 turns right, score 94, 0.6 s typical wait | llama.cpp | top score of all 39 local models; every turn right |
 | big | speech | Whisper large-v3 turbo | OpenAI | 1.6 GB | 2.0 GB | 31 wrong words of 2752 (1.1%), 114 ms typical wait | whisper.cpp, CrispASR | speech to text: the one every tool already supports |
 
-Totals: small 5.6 GB, small + mid 23.4 GB, all seven 41.9 GB.
+Totals: small 5.6 GB, small + mid 23.4 GB, all seven 41.8 GB.
 
 ## Get them
 
 ```
 sh fetch.sh small        # 5.6 GB
 sh fetch.sh mid          # small + mid, 23.4 GB
-sh fetch.sh all          # 41.9 GB
+sh fetch.sh all          # 41.8 GB
 sh fetch.sh all /Volumes/backup/models   # somewhere else
 ```
 
@@ -32,7 +32,8 @@ The script needs only curl and shasum (both ship with macOS and most Linux). It 
 - Memory used is the peak I measured on a Mac Studio with that 64k context loaded; a shorter context needs less.
 - Machine: Mac Studio, Apple M5 Ultra. Waits will be longer on smaller machines; which turns come out right should not change.
 - keep-list.csv has every model I tested, not only these seven, with its file, size, memory, licence, result, address and SHA-256, so you can pick differently.
-- 4 of the 64 files I tested are no longer on Hugging Face as tested: 3 were replaced with different contents under the same name, 1 is gone from its old address (checked 2026-12-11; the last column of the sheet says which). None of the seven. That is why the script pins checksums.
+- Pin the hash, not the name. 4 of the 64 single-file models I tested have been re-uploaded by their publishers since I downloaded them (routine: format updates), so the same address now gives different bytes: unsloth Inkling 2 Mini (23 Nov, "Support mainline llama.cpp"; the old file is kept under Old_Support), ggml-org Qwen3-ASR 0.6B and 1.7B (21 Nov), unsloth Qwen4 UD-Q3_K_XL (7 Dec, now in a subfolder). Checked 2026-12-11; the last column of the sheet has each file's status. None of the seven.
+- Counts: 39 tool models + 26 speech models = 65 rows in the sheet; 64 of them are a single file with a checksum (one speech model is a whole repository).
 - Full results and every transcript: darkgrade.com/toolbench and darkgrade.com/voicebench (data CC BY 4.0).
 
 Data dated 2026-12-04 (tools) and 2026-12-08 (speech).

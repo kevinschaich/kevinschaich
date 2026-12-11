@@ -16,7 +16,7 @@ export type Kit = {
 export const KITS: Kit[] = [
   {
     slug: "keep-list",
-    tag: "Local AI · 7 files, 41.9 GB",
+    tag: "Local AI · 7 files, 41.8 GB",
     title: "The open models worth the disk space",
     desc: "I ran 39 local models through one tool-use test and 26 speech models through one voice test on the same machine. A 3.5 GB file got 30 of 33 turns right. A 16.8 GB file got all 33. These are the seven I would keep, all Apache-2.0 or MIT, with a script that fetches them and checks each against the exact file I tested.",
     file: {
@@ -31,7 +31,7 @@ export const KITS: Kit[] = [
     ],
     steps: [
       "Unzip",
-      "sh fetch.sh small (5.6 GB), mid (23.4 GB) or all (41.9 GB)",
+      "sh fetch.sh small (5.6 GB), mid (23.4 GB) or all (41.8 GB)",
       "It resumes broken downloads and stops if a file is not the one tested",
       "Run it again any time to re-verify what you have",
     ],
