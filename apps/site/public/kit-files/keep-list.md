@@ -32,6 +32,7 @@ The script needs only curl and shasum (both ship with macOS and most Linux). It 
 - Memory used is the peak I measured on a Mac Studio with that 64k context loaded; a shorter context needs less.
 - Machine: Mac Studio, Apple M5 Ultra. Waits will be longer on smaller machines; which turns come out right should not change.
 - keep-list.csv has every model I tested, not only these seven, with its file, size, memory, licence, result, address and SHA-256, so you can pick differently.
+- 4 of the 64 files I tested are no longer on Hugging Face as tested: 3 were replaced with different contents under the same name, 1 is gone from its old address (checked 2026-12-11; the last column of the sheet says which). None of the seven. That is why the script pins checksums.
 - Full results and every transcript: darkgrade.com/toolbench and darkgrade.com/voicebench (data CC BY 4.0).
 
 Data dated 2026-12-04 (tools) and 2026-12-08 (speech).
