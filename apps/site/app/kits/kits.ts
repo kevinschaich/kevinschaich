@@ -15,6 +15,29 @@ export type Kit = {
 
 export const KITS: Kit[] = [
   {
+    slug: "film",
+    tag: "Claude Code · 1 skill + kit",
+    title: "The skill that made a 13-minute documentary",
+    desc: "A topic in, a narrated, animated film out: researched script, ElevenLabs voice, a 3D world behind typeset pages, score and sound effects, native 4K. It took eight versions to get right. The skill is everything version 8 knows, so the next film starts there.",
+    file: {
+      url: "/kit-files/darkgrade-film.zip",
+      name: "darkgrade-film.zip",
+      meta: "Zip · SKILL.md, the render kit, and notes on all eight versions",
+    },
+    extras: [
+      { url: "/kit-files/darkgrade-film.md", name: "darkgrade-film.md", label: "Just the skill file" },
+      { url: "/kit-files/film-process.md", name: "film-process.md", label: "What each version got wrong" },
+    ],
+    steps: [
+      "Unzip into ~/.claude/skills/",
+      "You need bun, ffmpeg, Chrome, an ElevenLabs key and a clone of github.com/darkgrade/darkgrade (for the 3D models)",
+      "Type /darkgrade-film and say what the film is about",
+      "It is built in Darkgrade's look. Change kit/brand.css to make it yours",
+    ],
+    listPrefix: "",
+    list: ["SKILL.md", "kit/engine.js, layout.js, motion.js", "kit/world/ (the 3D sets)", "kit/tools/ (voice, score, mix, render)", "references/process.md"],
+  },
+  {
     slug: "skills",
     tag: "Claude Code · 26 skills",
     title: "The 26 skills I type at Claude every day",
