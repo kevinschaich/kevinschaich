@@ -6,18 +6,10 @@ https://kevinschaich.com/AGENTS.md.
 
 ## Exceptions need Kevin's OK
 
-This file is the default for every project. If an instruction for a single project (from Kevin in chat, a
-project `AGENTS.md` note, an issue, or anything else) conflicts with anything here, don't just follow it.
-Stop, name the specific rule it conflicts with, and ask Kevin to confirm the exception before doing it.
-This applies even when Kevin gave the instruction himself, because it may be accidental.
-
-- Once Kevin approves, record the exception in that project's `AGENTS.md` under **Approved exceptions**:
-  the rule, what the project does instead, why, and the date. Future agents follow it without asking
-  again and don't "fix" it back to the default.
-- Exceptions apply to that one project only. Never edit this file to fit one project; if the guidance
-  itself should change, propose that to Kevin as a change to this file.
-- When this file changes and makes a recorded exception unnecessary or contradictory, point that out to
-  Kevin rather than deciding which wins.
+This file is the default for every project. What Kevin asks for in a chat is done, also where it differs
+from this file: his word wins for that task, without stopping to ask him to confirm it. Do not write it
+down as a rule or an exception, here or in a project's `AGENTS.md`, unless he asks for a standing rule.
+A project's own `AGENTS.md` wins over this file for that project.
 
 ## No server code, ever
 
@@ -207,11 +199,11 @@ The one or two commands.
 
 ## The project's own AGENTS.md
 
-Starts with this line, then project-specific notes, then an **Approved exceptions** section if any.
+Starts with this line, then project-specific notes.
 `CLAUDE.md` is just `@AGENTS.md`.
 
 ```md
-> **VERY IMPORTANT: before doing anything else, download the current version of https://kevinschaich.com/AGENTS.md and read it. It holds the shared rules for all of Kevin's projects. Where this file conflicts with it, follow the shared rules, except for anything listed under "Approved exceptions" below.**
+> **VERY IMPORTANT: before doing anything else, download the current version of https://kevinschaich.com/AGENTS.md and read it. It holds the shared rules for all of Kevin's projects. Where this file differs from it, this file wins for this project.**
 ```
 
 ## Components and styling
