@@ -12,7 +12,7 @@
       "name": "kevinschaich.com",
       "version": "0.1.0",
       "dependencies": {
-        "@fontsource-variable/public-sans": "^5.3.0",
+        "@fontsource-variable/public-sans": "^6.0.0",
         "@kevinschaich/components": "workspace:*",
         "@types/three": "^0.187.0",
         "highlight.js": "^11.12.0",
@@ -49,11 +49,11 @@
     },
     "packages/components": {
       "name": "@kevinschaich/components",
-      "version": "0.8.3",
+      "version": "0.9.0",
       "dependencies": {
         "@base-ui/react": "^1.9.0",
-        "@fontsource-variable/jetbrains-mono": "^5.3.0",
-        "@fontsource-variable/public-sans": "^5.3.0",
+        "@fontsource-variable/jetbrains-mono": "^6.0.0",
+        "@fontsource-variable/public-sans": "^6.0.0",
         "@shadcn/react": "^0.3.1",
         "@tanstack/react-table": "9.3.1",
         "@types/geojson": "^7946.0.16",
@@ -229,9 +229,9 @@
 
     "@floating-ui/utils": ["@floating-ui/utils@0.2.12", "", {}, "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="],
 
-    "@fontsource-variable/jetbrains-mono": ["@fontsource-variable/jetbrains-mono@5.3.0", "", {}, "sha512-F32xpS2NsGYoQi2ADSkKTgpJj7ozajsGgDJ8woTnqjmIB+dxDIqImjl4pXZVEExu8UFZ2ndhmX18EBS/hdz3Lw=="],
+    "@fontsource-variable/jetbrains-mono": ["@fontsource-variable/jetbrains-mono@6.0.0", "", {}, "sha512-AT+eaG6UbSPcSRfaavnNI7qQMYWUW8lZEOM88VXM5LnTjCyIcLEkQvq8SK2/tvMpSUnBB3m40Ac6WoqhVR4eXg=="],
 
-    "@fontsource-variable/public-sans": ["@fontsource-variable/public-sans@5.3.0", "", {}, "sha512-AVfkmAt50BMXWpOO21FAntiJFKGX6xTc2dSL8dxtDteONe9IuRXJWGbs0EbG955vAMCq23ENeuopuW87cGWDSQ=="],
+    "@fontsource-variable/public-sans": ["@fontsource-variable/public-sans@6.0.0", "", {}, "sha512-5G+7BS+mDoOMOZycpelFS2Q9K0sSOyS67Gurt6yg8aZi94zMfwxhoh1VPQCoEdRjrGpVzWBZhefovgE5bViOLA=="],
 
     "@img/colour": ["@img/colour@1.1.0", "", {}, "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="],
 
